@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Contact & To-Do Manager</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <h1>📨 Smart Contact Form & 🗒️ Task Tracker</h1>
+    <p>Elegant Design · Mobile Friendly · Interactive JS Features</p>
+  </header> 
+  <main class="grid-layout">
+    <!-- Contact Form -->
+    <section class="card form-section">
+      <h2>Contact Form</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Enter your full name" required />
+        <input type="email" id="email" placeholder="Enter your email address" required />
+        <textarea id="message" placeholder="Type your message here..." required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <p id="formMsg" class="form-msg"></p>
+    </section>
+
+    <!-- To-Do List -->
+    <section class="card todo-section">
+      <h2>To-Do List</h2>
+      <div class="todo-input">
+        <input type="text" id="taskInput" placeholder="What do you need to do?" />
+        <button onclick="addTask()">Add Task</button>
+      </div>
+      <ul id="taskList"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
